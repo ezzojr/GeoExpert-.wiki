@@ -1,19 +1,19 @@
-TASK DISRIBUTION AND SHI
+# TASK DISRIBUTION AND SHI
 
-═══════════════════════════════════════════════════════════════════════
-                        GEOEXPERT PROJECT
-                    CODING TASK DISTRIBUTION
-                         4 TEAM MEMBERS
-═══════════════════════════════════════════════════════════════════════
+<p>═══════════════════════════════════════════════════════════════════════
+                         <p> GEOEXPERT PROJECT
+                    <p> CODING TASK DISTRIBUTION 
+                        <p> 4 TEAM MEMBERS 
+<p>═══════════════════════════════════════════════════════════════════════
 
-PROJECT: GeoExpert - Web-Based Learning System
-COURSE: CT050-3-2-WAPP
-GITHUB: https://github.com/ezzojr/GeoExpert-
-
-
-═══════════════════════════════════════════════════════════════════════
-                            GROUND RULES
-═══════════════════════════════════════════════════════════════════════
+<p>PROJECT: GeoExpert - Web-Based Learning System
+<p>COURSE: CT050-3-2-WAPP
+<p>GITHUB: https://github.com/ezzojr/GeoExpert-
+<p>
+<p>
+<p>═══════════════════════════════════════════════════════════════════════
+<h2>                            GROUND RULES
+<p>═══════════════════════════════════════════════════════════════════════
 
 1. Each member works on DIFFERENT files to avoid conflicts
 2. Everyone codes both frontend (.aspx) and backend (.cs)
@@ -22,9 +22,9 @@ GITHUB: https://github.com/ezzojr/GeoExpert-
 5. Add comments with your name in DBHelper.cs
 
 
-═══════════════════════════════════════════════════════════════════════
-                    MEMBER A - AUTHENTICATION & HOME
-═══════════════════════════════════════════════════════════════════════
+<p>═══════════════════════════════════════════════════════════════════════
+        <h2>            MEMBER A - AUTHENTICATION & HOME
+<p>═══════════════════════════════════════════════════════════════════════
 
 YOUR FILES:
 □ Pages/Login.aspx + Login.aspx.cs
@@ -66,9 +66,9 @@ COMPLETION CHECKLIST:
 ✓ Navigation changes for logged in/out users
 
 
-═══════════════════════════════════════════════════════════════════════
-                    MEMBER B - COUNTRIES SYSTEM
-═══════════════════════════════════════════════════════════════════════
+<p>═══════════════════════════════════════════════════════════════════════
+<h2>                    MEMBER B - COUNTRIES SYSTEM
+<p>═══════════════════════════════════════════════════════════════════════
 
 YOUR FILES:
 □ Pages/Countries.aspx + Countries.aspx.cs
@@ -126,9 +126,9 @@ COMPLETION CHECKLIST:
 ✓ View count increases when country is clicked
 
 
-═══════════════════════════════════════════════════════════════════════
-                        MEMBER C - QUIZ SYSTEM
-═══════════════════════════════════════════════════════════════════════
+<p>═══════════════════════════════════════════════════════════════════════
+<h2>                        MEMBER C - QUIZ SYSTEM
+<p>═══════════════════════════════════════════════════════════════════════
 
 YOUR FILES:
 □ Pages/Quiz.aspx + Quiz.aspx.cs
