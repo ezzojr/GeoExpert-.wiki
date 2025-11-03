@@ -28,43 +28,43 @@
 <p>═════════════════════════════════════════════════════════════
 
 YOUR FILES:
-□ Pages/Login.aspx + Login.aspx.cs
-□ Pages/Register.aspx + Register.aspx.cs
-□ Default.aspx + Default.aspx.cs
-□ Site.Master + Site.Master.cs
+* Pages/Login.aspx + Login.aspx.cs
+* Pages/Register.aspx + Register.aspx.cs
+* Default.aspx + Default.aspx.cs
+* Site.Master + Site.Master.cs
 
 YOUR TASKS:
 
 1. LOGIN SYSTEM ENHANCEMENT
-   □ Add "Remember Me" functionality using cookies
-   □ Track failed login attempts (max 3, then lock for 5 minutes)
-   □ Show proper error messages
-   □ Redirect to correct page based on role (Admin → Dashboard, User → Profile)
+   * Add "Remember Me" functionality using cookies
+   * Track failed login attempts (max 3, then lock for 5 minutes)
+   * Show proper error messages
+   * Redirect to correct page based on role (Admin → Dashboard, User → Profile)
 
 2. REGISTRATION SYSTEM
-   □ Check if username already exists (show error in real-time)
-   □ Check if email already exists
-   □ Password strength validation (at least 6 characters)
-   □ Show success message after registration
+   * Check if username already exists (show error in real-time)
+   * Check if email already exists
+   * Password strength validation (at least 6 characters)
+   * Show success message after registration
 
 3. HOMEPAGE (Default.aspx)
-   □ Load featured countries from database (top 3 most viewed)
-   □ Show real statistics (count users, countries, quizzes from database)
-   □ Make all buttons and links functional
-   □ Add "Latest Activity" section (optional)
+   * Load featured countries from database (top 3 most viewed)
+   * Show real statistics (count users, countries, quizzes from database)
+   * Make all buttons and links functional
+   * Add "Latest Activity" section (optional)
 
 4. SITE.MASTER (NAVIGATION)
-   □ Show/hide navigation links based on login status
-   □ Show username in navbar when logged in ("Welcome, John!")
-   □ Make logout button work properly
-   □ Fix all navigation links to correct pages
+   * Show/hide navigation links based on login status
+   * Show username in navbar when logged in ("Welcome, John!")
+   * Make logout button work properly
+   * Fix all navigation links to correct pages
 
 COMPLETION CHECKLIST:
-✓ User can register successfully
-✓ User can login with validation
-✓ Failed login attempts are tracked
-✓ Homepage shows real data from database
-✓ Navigation changes for logged in/out users
+* ✓ User can register successfully
+* ✓ User can login with validation
+* ✓ Failed login attempts are tracked
+* ✓ Homepage shows real data from database
+* ✓ Navigation changes for logged in/out users
 
 
 <p>════════════════════════════════════════════════════════════
