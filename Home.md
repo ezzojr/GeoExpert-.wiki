@@ -24,7 +24,7 @@
 
 
 <p>═════════════════════════════════════════════════════════════
-        <h3>            MEMBER A - AUTHENTICATION & HOME
+        <h3>            MEMBER A - AUTHENTICATION & HOME (Ezzo)
 <p>═════════════════════════════════════════════════════════════
 
 YOUR FILES:
@@ -68,7 +68,7 @@ COMPLETION CHECKLIST:
 
 
 <p>════════════════════════════════════════════════════════════
-<h3>                    MEMBER B - COUNTRIES SYSTEM
+<h3>                    MEMBER B - COUNTRIES SYSTEM (Mahmoud)
 <p>════════════════════════════════════════════════════════════
 
 YOUR FILES:
@@ -128,7 +128,7 @@ COMPLETION CHECKLIST:
 
 
 <p>════════════════════════════════════════════════════════════
-<h3>                        MEMBER C - QUIZ SYSTEM
+<h3>                        MEMBER C - QUIZ SYSTEM (Mohammed)
 <p>════════════════════════════════════════════════════════════
 
 YOUR FILES:
@@ -204,7 +204,7 @@ COMPLETION CHECKLIST:
 
 
 <p>═════════════════════════════════════════════════════════════
-<h3>                    MEMBER D - PROFILE & ADMIN SYSTEM
+<h3>                    MEMBER D - PROFILE & ADMIN SYSTEM (Abdalla)
 <p>═════════════════════════════════════════════════════════════
 
 YOUR FILES:
@@ -554,31 +554,6 @@ STEP 6: Create Pull Request on GitHub
     - Wait for approval and merge
 
 
-<p>═══════════════════════════════════════════════════════════════════════
-<h2>                        COMMUNICATION GUIDELINES
-<p>═══════════════════════════════════════════════════════════════════════
-
-DAILY CHECK-IN (5 minutes on WhatsApp/Discord):
-□ What did you do yesterday?
-□ What will you do today?
-□ Any blockers or questions?
-
-BEFORE PUSHING CODE:
-□ Test your feature locally
-□ Make sure it doesn't break existing features
-□ Add meaningful commit messages
-□ Check if you need to update DBHelper.cs
-
-BEFORE MERGING:
-□ Get at least 1 team member to review your code
-□ Test on another computer if possible
-□ Make sure no conflicts with main branch
-
-IF YOU NEED HELP:
-□ Ask in group chat first
-□ Share screenshot of error
-□ Share relevant code snippet
-□ Don't stay stuck for more than 30 minutes!
 
 
 <p>═══════════════════════════════════════════════════════════════════════
