@@ -39,7 +39,7 @@
 <p> for gitignore text to stop mdf changes
 <p> documentation
 <p> Video
-<p> buttons on homepage are not working
+<p> buttons on homepage are not working and navigation disappears when window is too small
 
 
 
