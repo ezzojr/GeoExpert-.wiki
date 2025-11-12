@@ -39,6 +39,7 @@
 <p> for gitignore text to stop mdf changes
 <p> documentation
 <p> Video
+<p> buttons on homepage are not working
 
 
 
