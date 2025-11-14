@@ -24,7 +24,6 @@
 
 # Abdallah:
 <p> disable demote admin button
-<p> add creator role and split rights from admin
 <p> teacher's profile doesn't has to show badges and quizzes and shi 
 <p> admin should not be able to do quizzes
 <p> Admin should not be able to eliminate themselves
