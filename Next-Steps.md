@@ -39,6 +39,7 @@
 <p> documentation
 <p> Video
 <p> do more testing (big man ting)
+<p> navigation point Quizzes points to countries
 
 
 
