@@ -6,23 +6,25 @@
 
 
 # Mahmoud:
-<p>** upload picture function to manage country and make sure its displayed (I'll try)**
+<p> **upload picture function to manage country and make sure its displayed (I'll try)**
+<p> ** small window navigation**
+<p> Text ezzo if he needs help with the progressbar / badges
 <p> share achievement on other socials
-<p>** small window navigation**
 <p> Comments (big man ting)
-<p> do more testing (small man ting)
+
  
 
 
 # Ezzo:
 <p> **badges showing**
+<p> **add progress bar**
+<p> tell Mahmoud you're done
+<p> if done by tonight work on next task if not leave out warning signs
 <p> warning signs more consistent (no pop up then inline then...) 
-<p> edit profile
-<p>** add progress bar **
 <p> publish the website (big man ting)
 
 # Abdallah:
-<p> 
+<p> start documentation start tomorrow
 <p> 
 <p>
 <p> 
@@ -31,15 +33,11 @@
 <p> 
 
 
-<p> AI chatbot (big man ting)
-
 # General:
-<p> for gitignore text to stop mdf changes
 <p> documentation
 <p> Video
-<p> do more testing (big man ting)
-<p>** navigation point Quizzes points to countries**
-<p>** home and logo button doesent work when signed in**
+<p> ** navigation point Quizzes points to countries**
+<p> ** home and logo button doesn't work when signed in**
 
 
 
