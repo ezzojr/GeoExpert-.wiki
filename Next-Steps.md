@@ -1,6 +1,6 @@
 # To Do
 # Mohammed:
-<p> ** adding show password in the login page **
+<p> **** adding show password in the login page ****
 <p> **Sign out when going to home screen by pressing the logo**
 <p> sign up with google / apple (big man ting)
 
