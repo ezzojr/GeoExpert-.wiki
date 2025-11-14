@@ -25,7 +25,7 @@
 # Abdallah:
 <p> disable demote admin button - done
 <p> teacher's profile doesn't has to show badges and quizzes and shi - done
-<p> admin should not be able to do quizzes
+<p> admin should not be able to do quizzes - done
 <p> Admin should not be able to eliminate themselves - done
 <p> Admin shouldn't have progress and shi in their profile - done
 <p> admin can only view quizzis (can laaa) - done
