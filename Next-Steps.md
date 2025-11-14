@@ -23,13 +23,13 @@
 <p> publish the website (big man ting)
 
 # Abdallah:
-<p> disable demote admin button
+<p> disable demote admin button - done
 <p> teacher's profile doesn't has to show badges and quizzes and shi 
 <p> admin should not be able to do quizzes
-<p> Admin should not be able to eliminate themselves
+<p> Admin should not be able to eliminate themselves - done
 <p> Admin shouldn't have progress and shi in their profile
-<p> admin can only view quizzis (can laaa)
-<p> shifting the country managment from admin to lecturer
+<p> admin can only view quizzis (can laaa) - done
+<p> shifting the country managment from admin to lecturer - done
 <p> upload picture function to manage country and make sure its displayed
 
 <p> AI chatbot (big man ting)
