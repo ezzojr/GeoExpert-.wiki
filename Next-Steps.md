@@ -6,6 +6,7 @@
 
 
 # Mahmoud:
+<p> adding flags
 <p> share achievement on other socials
 <p> small window navigation
 <p> Comments (big man ting)
@@ -22,13 +23,13 @@
 <p> publish the website (big man ting)
 
 # Abdallah:
-<p> disable demote admin button - done
-<p> teacher's profile doesn't has to show badges and quizzes and shi - done
-<p> admin should not be able to do quizzes - done
-<p> Admin should not be able to eliminate themselves - done
-<p> Admin shouldn't have progress and shi in their profile - done
-<p> admin can only view quizzis (can laaa) - done
-<p> shifting the country managment from admin to lecturer - done
+<p> 
+<p> 
+<p>
+<p> 
+<p> 
+<p> 
+<p> 
 
 
 <p> AI chatbot (big man ting)
