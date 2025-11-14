@@ -30,7 +30,7 @@
 <p> Admin shouldn't have progress and shi in their profile
 <p> admin can only view quizzis (can laaa) - done
 <p> shifting the country managment from admin to lecturer - done
-<p> upload picture function to manage country and make sure its displayed
+<p> upload picture function to manage country and make sure its displayed (cannnot wallhai)
 
 <p> AI chatbot (big man ting)
 
