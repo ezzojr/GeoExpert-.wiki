@@ -1,6 +1,5 @@
 # To Do
 # Mohammed:
-
 <p> adding show password in the login page 
 <p> Sign out when going to home screen by pressing the logo
 <p> sign up with google / apple (big man ting)
@@ -10,7 +9,7 @@
 <p> share achievement on other socials
 <p> small window navigation
 <p> Comments (big man ting)
-
+<p> upload picture function to manage country and make sure its displayed (I'll try)
 <p> do more testing (small man ting)
  
 
@@ -30,7 +29,7 @@
 <p> Admin shouldn't have progress and shi in their profile - done
 <p> admin can only view quizzis (can laaa) - done
 <p> shifting the country managment from admin to lecturer - done
-<p> upload picture function to manage country and make sure its displayed (cannnot wallhai)
+
 
 <p> AI chatbot (big man ting)
 
