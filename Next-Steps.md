@@ -9,6 +9,8 @@
 <p> **upload picture function to manage country and make sure its displayed (I'll try)** - done
 <p> share achievement on other socials
 <p> Comments (big man ting)
+<p> minor layout defaults: Profile picture
+<p> code crashing when adding picture
 
  
 
