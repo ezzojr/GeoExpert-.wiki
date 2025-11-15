@@ -6,9 +6,7 @@
 
 
 # Mahmoud:
-<p> **upload picture function to manage country and make sure its displayed (I'll try)**
-<p> ** small window navigation**
-<p> Text ezzo if he needs help with the progressbar / badges
+<p> **upload picture function to manage country and make sure its displayed (I'll try)** - done
 <p> share achievement on other socials
 <p> Comments (big man ting)
 
@@ -38,6 +36,7 @@
 <p> Video
 <p> ** navigation point Quizzes points to countries**
 <p> ** home and logo button doesn't work when signed in**
+<p> ** small window navigation**
 
 
 
