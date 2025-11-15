@@ -5,6 +5,7 @@
 
 
 # Mahmoud:
+<p> make display of 3 default
 <p> forget password and other changes not showing up
 <p> code crashing when adding picture
 <p> add the flag on countriesDetails
